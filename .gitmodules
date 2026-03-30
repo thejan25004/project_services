@@ -1,0 +1,9 @@
+[submodule "enrollment-service"]
+	path = enrollment-service
+	url = https://github.com/thejan25004/enrollment-service.git
+[submodule "program-service"]
+	path = program-service
+	url = https://github.com/thejan25004/program-service.git
+[submodule "student-service"]
+	path = student-service
+	url = https://github.com/thejan25004/student-service.git
